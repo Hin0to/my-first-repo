@@ -1,10 +1,10 @@
 # My First Repo
 
-A simple repository to practise contributing to open sorce projects.
+A simple repository to practise contributing to open source projects.
 
 ## Getting Started
 
-Clone the repo and expolre the files.
+Clone the repo and explore the files.
 
 ```
 git clone https://github.com/Hin0to/my-first-repo.git
@@ -12,4 +12,4 @@ git clone https://github.com/Hin0to/my-first-repo.git
 
 ## Contributing
 
-Pull requests are wellcome!
+Pull requests are welcome!
