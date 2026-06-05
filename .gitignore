@@ -1,0 +1,19 @@
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor / tooling
+.claude/
+
+# Local app data / secrets (never commit)
+settings.json
+recordings/
+*.mp4
+*.wav
+memory_log.jsonl
+_preview.png
